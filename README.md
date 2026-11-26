@@ -1,6 +1,6 @@
 # Terver
 
-A **very cool** terminal-based Minecraft server hosting manager built with Rust. Manage multiple servers with style!
+A **very cool** terminal based Minecraft server hosting manager built with Rust. Manage multiple servers with style!
 
 ## Features
 
@@ -22,7 +22,7 @@ A **very cool** terminal-based Minecraft server hosting manager built with Rust.
 
 ## Installation
 
-### Pre-built Binaries
+### Pre built Binaries
 
 Download from [Releases](https://github.com/nypryt/Terver/releases)
 
@@ -130,7 +130,7 @@ The binary will be at `target/release/terver` (or `terver.exe` on Windows).
 | Type | Plugins | Mods | Description |
 |------|---------|------|-------------|
 | Vanilla | ❌ | ❌ | Official Mojang server |
-| Paper | ✅ | ❌ | High-performance Spigot fork |
+| Paper | ✅ | ❌ | High performance Spigot fork |
 | Spigot | ✅ | ❌ | Classic plugin server |
 | Purpur | ✅ | ❌ | Paper fork with more features |
 | Fabric | ❌ | ✅ | Lightweight mod loader |
@@ -156,7 +156,7 @@ backup.interval_hours = 6
 
 ## Themes
 
-Built-in themes:
+Built in themes:
 - **Tokyo Night** (default) - Dark blue/purple
 - **Catppuccin Mocha** - Warm pastels
 - **Dracula** - Purple/pink dark theme
@@ -225,7 +225,7 @@ src/
 ├── config/              # Configuration management
 ├── server/              # Server types and lifecycle
 ├── mods/                # Mod and plugin management
-├── theme/               # Theme system (8 built-in themes)
+├── theme/               # Theme system (8 built in themes)
 ├── widgets/             # Custom TUI widgets
 ├── utils/               # Utility functions
 ├── api/                 # API clients (Mojang, PaperMC, etc.)
