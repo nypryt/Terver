@@ -253,3 +253,7 @@ Apache-2.0 License - see [LICENSE](LICENSE) for details.
 ---
 
 **Terver** - Because managing Minecraft servers should be cool! 🎮✨
+
+<p align="center">
+  <sub>Nypr copyright 2026 all rights reserved</sub>
+</p>
